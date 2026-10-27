@@ -72,7 +72,7 @@
 
 ## 运行
 
-需要 Node.js 18+，配乐部分需要 Python 3（numpy、scipy）。
+需要 Node.js 22.6 或更高版本（`npm run music` 直接运行 TypeScript 脚本），配乐部分需要 Python 3（numpy、scipy）。
 
 ```bash
 npm install
