@@ -6,6 +6,8 @@
 
 画面全部由代码生成：React + SVG + three.js，用 [Remotion](https://www.remotion.dev/) 渲染成视频。配乐由 Python 程序合成，没有使用任何外部图片、视频或音频素材。
 
+本片与全部代码使用 **[Claude Code](https://www.anthropic.com/claude-code)（Claude Opus 5.5）** 制作。
+
 > 《易经》又称《周易》，英文通常写作 **I Ching** 或 **Yijing**（"I Ching" 是"易经"二字的旧式拼音）。它是中国最古老的典籍之一，被尊为"群经之首"。
 
 <p align="center">
@@ -65,6 +67,7 @@
 
 ## 技术
 
+- **制作工具**：[Claude Code](https://www.anthropic.com/claude-code)，模型 Claude Opus 5.5。
 - **视频框架**：[Remotion 4](https://www.remotion.dev/)（用 React 写视频），每一帧都是时间的纯函数。
 - **画面**：SVG 和 three.js，卦象、圆图、方图、六维立方体投影等全部由数据生成。
 - **配乐**：`gen_music.py` 用 numpy/scipy 合成，按画面事件的时间表发声，每章使用不同配器。
@@ -109,7 +112,7 @@ docs/         README 截图
 
 ## 作者 · 定制
 
-制作：**@voidJan**（X / Twitter：[https://x.com/voidJan](https://x.com/voidJan)）
+制作：**@voidJan**（X / Twitter：[https://x.com/voidJan](https://x.com/voidJan)）　·　制作工具：Claude Code（Claude Opus 5.5）
 
 可以为课程、书籍、品牌和展览定制同类的**知识可视化 / 数据动画视频**，欢迎在 X 上私信联系。
 
